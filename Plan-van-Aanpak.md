@@ -20,19 +20,27 @@ PC4U is een bedrijf dat pc's verkoopt. Het bedrijf heeft een website en een asso
 * Gebruikers moeten zich kunnen aanmelden als klant, artikelen uitkiezen, in hun winkelwagentje leggen en hun bestelling afronden. Voor de eigenaar moet het mogelijk zijn in een afgeschermd gedeelte artikelen toe te voegen, te wijzigen en te verwijderen.
 
 ### Aanleiding
-PC4U heeft een website waarop de pc's die PC4U aanbiedt zichtbaar zijn. PC4U krijgt veel bezoekers op hun website en wilt daarom dat de pc's via het internet aangeboden en besteld kunnen worden. Dit project is mij toegewezen, omdat de website ook door mij gemaakt is en ik de kennis en ervaring heb om een online webwinkel te bouwen.
+PC4U heeft een website waarop de pc's die PC4U aanbiedt zichtbaar zijn. PC4U krijgt veel bezoekers op hun website en wilt daarom dat de pc's via het internet aangeboden, besteld, en beheerd kunnen worden. Dit project is mij toegewezen, omdat de website ook door mij gemaakt is en ik de kennis en ervaring heb om een online webwinkel te bouwen.
 
 ### Projectorganisatie
 Dit project bevat alleen twee rollen en twee individuelen, namelijk de klant en de projectleider/ontwikkelaar.
 
 ### Taakverdeling
-[Taakverdeling (inclusief prio en status)](https://trello.com/b/uSM3Hv0q/pc4u)
+
 
 ### Afbakening
 * Betaalmodules hoeven niet ingebouwd worden.
 * De webwinkel hoeft niet door mij op het internet geplaatst worden.
 
+### Mijlpaalproducten
+#### Tussentijdse producten
+* Aanmelden en inloggen
+* Beheeromgeving waar pc's aanbiedingen geplaatst, aangepast, of verwijderd kunnen worden.
+* Assortiment bekijken, filteren, artikelen in detail bekijken
+* Artikelen in winkelwagentje leggen, inhoud van het winkelwagentje bestellen, bestellingen afronden
+* Facturen opsturen
+#### Eindproduct
+* Alle tussentijdse producten in zijn geheel vormen het eindproduct.
 
-
-
-
+### Globale planning
+[Globale planning](https://trello.com/b/uSM3Hv0q/pc4u)
