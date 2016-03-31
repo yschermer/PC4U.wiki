@@ -16,12 +16,22 @@
 14. Detailplanning
 
 ### Opdrachtomschrijving
-PC4U is een bedrijf dat pc's verkoopt. Het bedrijf heeft een website en een assortiment van pc's die zichtbaar voor bezoekers zijn. Wat er echter ontbreekt is dat online winkelen voor pc's niet mogelijk is op de website. Het doel van dit project is om het mogelijk te maken om online voor pc's te winkelen op de website van PC4U. Aan het eind van dit project wordt verwacht dat het volgende geleverd is: een online webshop waarop de pc's van PC4U aangeboden kunnen worden.
+PC4U is een bedrijf dat pc's verkoopt. Het bedrijf heeft een website en een assortiment van pc's die zichtbaar voor bezoekers zijn. Wat er echter ontbreekt is dat online winkelen voor pc's niet mogelijk is op de website. Het doel van dit project is het volgende:
+* Gebruikers moeten zich kunnen aanmelden als klant, artikelen uitkiezen, in hun winkelwagentje leggen en hun bestelling afronden. Voor de eigenaar moet het mogelijk zijn in een afgeschermd gedeelte artikelen toe te voegen, te wijzigen en te verwijderen.
 
 ### Aanleiding
-PC4U heeft een website waarop de pc's die PC4U aanbiedt zichtbaar zijn. PC4U krijgt veel bezoekers op hun website en wilt daarom dat de pc's via het internet aangeboden en besteld kunnen worden. Dit project is mij toegewezen, omdat de website ook door mij gemaakt is.
+PC4U heeft een website waarop de pc's die PC4U aanbiedt zichtbaar zijn. PC4U krijgt veel bezoekers op hun website en wilt daarom dat de pc's via het internet aangeboden en besteld kunnen worden. Dit project is mij toegewezen, omdat de website ook door mij gemaakt is en ik de kennis en ervaring heb om een online webwinkel te bouwen.
 
 ### Projectorganisatie
+Dit project bevat alleen twee rollen en twee individuelen, namelijk de klant en de projectleider/ontwikkelaar.
+
+### Taakverdeling
+[Taakverdeling (inclusief prio en status)](https://trello.com/b/uSM3Hv0q/pc4u)
+
+### Afbakening
+* Betaalmodules hoeven niet ingebouwd worden.
+* De webwinkel hoeft niet door mij op het internet geplaatst worden.
+
 
 
 
