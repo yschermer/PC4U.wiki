@@ -1,4 +1,17 @@
 # Functioneel ontwerp
+## Wireframes
+### Home en Assortiment
+![Home en Assortiment](https://i.imgsafe.org/ea786ca.png)
+
+### Detail (meer informatie over het product)
+![Detail](https://i.imgsafe.org/eb277ea.png)
+
+### Winkelwagen
+![Winkelwagen](https://i.imgsafe.org/e904c7a.png)
+
+### Checkout
+![Checkout](https://i.imgsafe.org/e904c7a.png)
+
 ## Use-case diagram
 ![Use-case diagram](http://i64.tinypic.com/f1l85v.jpg)
 
