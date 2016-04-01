@@ -39,8 +39,48 @@ Dit project bevat alleen twee rollen en twee individuelen, namelijk de klant en 
 * Assortiment bekijken, filteren, artikelen in detail bekijken
 * Artikelen in winkelwagentje leggen, inhoud van het winkelwagentje bestellen, bestellingen afronden
 * Facturen opsturen
+
 #### Eindproduct
 * Alle tussentijdse producten in zijn geheel vormen het eindproduct.
 
 ### Globale planning
 [Globale planning](https://trello.com/b/uSM3Hv0q/pc4u)
+
+### Randvoorwaarden
+* Het eindproduct moet opgeleverd zijn op 22 januari 2016.
+* Aan het project werken alleen: Brian, Larissa, en Yoshio.
+
+### Risicofactoren
+* Miscommunicatie tussen opdrachtgever en projectgroep. **Het overleg wordt genotuleerd en gemaild naar de opdrachtgever.**
+* Verliezen van de broncode. **De broncode wordt geplaatst in een online repository op github. Elke middel tot grote functionaliteit moet z.s.m. worden doorgevoerd naar deze repository om zo min mogelijk (nieuwe) broncode kwijt te raken.**
+* Werk niet op tijd af. **Een buffer wordt ingehouden op de tijd die we krijgen, zodat er tijd over is om het werk dat nog niet af is, in te halen.**
+
+### Mensen en hulpmiddelen
+Het project is gebonden aan 3 ontwikkelaars, welke allemaal rouleren in de functie van projectleider en ontwikkelaar.
+#### Hulpmiddelen
+##### Hardware
+* Laptops die minimaal de nieuwste gen. i5 processor en netwerkverbinding hebben. (ontwikkeling)
+
+##### Software
+* Windows OS, VS2015 of hoger, MS Word 2013 of hoger, Github, en SSMS. (ontwikkeling)
+
+### Methoden en technieken
+#### Methode
+* UML
+* SCRUM
+
+#### Technieken
+* Interviewen
+* Documenteren
+* Presenteren
+* Brainstormen
+
+### Kosten-baten analyse
+n.v.t.
+
+### Wijze van rapporteren
+* [Rapportage] - [Media] - [Datum] - [Actoren]
+* Interview - Mail - Elke eerste dag v/d maand in de projectperiode - Projectleider en opdrachtgever
+* Tussentijdse producten - Presentatie en mail - Om de 2 weken in de projectperiode - Projecgroep en opdrachtgever
+* Eindproduct - Presentatie en mail - Zodra alle tussentijdse producten voltooid zijn - Projecgroep en opdrachtgever
+
