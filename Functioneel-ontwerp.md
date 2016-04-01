@@ -10,13 +10,13 @@
 * Pre-condities: De bezoeker moet ingelogd zijn als klant.
 * Post-condities: De bezoeker heeft een artikel besteld.
 * Verloop van proces:
- 
-1. Bezoeker/klant bekijkt één of meerdere artikelen.
-2. Bezoeker/klant voegt één of meerdere artikelen aan zijn/haar winkelwagen toe.
-3. Bezoeker/klant wilt bestellen.
-4. Bezoeker/klant logt in of registreert.
-5. Klant rond de bestelling af.
-6. Klant ontvangt factuur per mail.
+    1. Bezoeker/klant bekijkt één of meerdere artikelen.
+    2. Bezoeker/klant voegt één of meerdere artikelen aan zijn/haar winkelwagen toe.
+    3. Bezoeker/klant wilt bestellen.
+    4. Bezoeker/klant logt in of registreert.
+    5. Klant rond de bestelling af.
+    6. Klant ontvangt factuur per mail.
+    7. Klant logt uit.
 
 * Alternatief verloop van proces: De bezoeker/klant logt of registreert eerst voordat ze het bestellen in willen stappen. ** Bezoeker/klant wordt dan niet verzocht om nogmaals in te loggen of te registreren.**
 * Uitzonderingen: Artikel in winkelwagen is niet meer op voorraad. **Klant wordt ingelicht over de uitzondering en kan het artikel nu niet bestellen, de andere artikelen die wel op voorraad zijn echter wel.**
@@ -28,11 +28,10 @@
 * Pre-condities: De beheerder moet ingelogd zijn.
 * Post-condities: De beheerder heeft een artikel of categorie toegevoegd, verwijderd of aangepast.
 * Verloop van proces: 
-
-1. Beheerder logt in.
-2. Beheerder bekijkt het overzicht van artikelen en categorieën.
-3. Beheerder voegt een artikel of categorie toe, verwijderd of past deze aan.
-
+    1. Beheerder logt in.
+    2. Beheerder bekijkt het overzicht van artikelen en categorieën.
+    3. Beheerder voegt een artikel of categorie toe, verwijderd of past deze aan.
+    4. Beheerder logt uit.
 * Alternatief verloop van proces: -
 * Uitzonderingen: -
 
