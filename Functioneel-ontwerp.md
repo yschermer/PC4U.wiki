@@ -16,7 +16,6 @@
     4. Bezoeker/klant logt in of registreert.
     5. Klant rond de bestelling af.
     6. Klant ontvangt factuur per mail.
-    7. Klant logt uit.
 
 * Alternatief verloop van proces: De bezoeker/klant logt of registreert eerst voordat ze het bestellen in willen stappen. ** Bezoeker/klant wordt dan niet verzocht om nogmaals in te loggen of te registreren.**
 * Uitzonderingen: Artikel in winkelwagen is niet meer op voorraad. **Klant wordt ingelicht over de uitzondering en kan het artikel nu niet bestellen, de andere artikelen die wel op voorraad zijn echter wel.**
@@ -31,8 +30,12 @@
     1. Beheerder logt in.
     2. Beheerder bekijkt het overzicht van artikelen en categorieën.
     3. Beheerder voegt een artikel of categorie toe, verwijderd of past deze aan.
-    4. Beheerder logt uit.
 * Alternatief verloop van proces: -
 * Uitzonderingen: -
 
+## Activiteitendiagrammen
+### Activiteitendiagram van de webshop
+![Activiteitendiagram (webshop)](http://i67.tinypic.com/of0ntg.png)
 
+### Activiteitendiagram van de webshop (beheer)
+![Activiteitendiagram (webshopbeheer)](http://i65.tinypic.com/qrn98l.png)
