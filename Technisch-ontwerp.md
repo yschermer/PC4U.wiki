@@ -1,6 +1,6 @@
 # Technisch ontwerp
 ## Klassendiagram
-![Klassendiagram](https://i.imgsafe.org/a146e78.png)
+![Klassendiagram](https://i.imgsafe.org/09d5938.png)
 
 ## Database ontwerp
 ### ERD (Entiteit-Relatie diagram)
