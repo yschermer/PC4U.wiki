@@ -4,10 +4,10 @@
 ![Home en Assortiment](https://i.imgsafe.org/ea786ca.png)
 
 ### Detail (meer informatie over het product)
-![Detail](https://i.imgsafe.org/eb277ea.png)
+![Detail](https://i.imgsafe.org/e9b970d.png)
 
 ### Winkelwagen
-![Winkelwagen](https://i.imgsafe.org/e904c7a.png)
+![Winkelwagen](https://i.imgsafe.org/eb277ea.png)
 
 ### Checkout
 ![Checkout](https://i.imgsafe.org/e904c7a.png)
