@@ -26,7 +26,14 @@ PC4U heeft een website waarop de pc's die PC4U aanbiedt zichtbaar zijn. PC4U kri
 Dit project bevat alleen twee rollen en twee individuelen, namelijk de klant en de projectleider/ontwikkelaar.
 
 ### Taakverdeling
-
+* [Activiteit] - [Uitvoerder]
+* Voorbereiden, afnemen, uitwerken interview - Projectleider
+* Schrijven, inleveren Plan van Aanpak - Projectleider
+* Use-case, activiteitendiagram, en wireframes uitwerken - Projectgroep
+* Klassendiagram en database ontwerp uitwerken - Ontwikkelaars
+* Programmeren - Ontwikkelaars
+* Rapportage(s) schrijven - Projectleider
+* Presenteren - Projectgroep
 
 ### Afbakening
 * Betaalmodules hoeven niet ingebouwd worden.
